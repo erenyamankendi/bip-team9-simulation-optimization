@@ -64,7 +64,7 @@ Edit [src/ps_com/config.py](../src/ps_com/config.py):
 
 | Setting | What to check |
 | --- | --- |
-| `MODEL_FILE` | Path to your working copy of the `.spp` in folder `model`|
+| `MODEL_FILE` | Path to your working copy of the `.spp`. Found automatically: the single `.spp` in folder `model`, whatever its name |
 | `MODEL_FRAME` | Full frame path in PS Class Library Tree,`.Models.XXXX` |
 | `LICENSE`, `PROGID` | License type and installed Plant Simulation version |
 | `EVENT_CONTROLLER` | Name of the frame's EventController |

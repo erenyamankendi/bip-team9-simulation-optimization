@@ -35,8 +35,8 @@ def model_fingerprint():
         path = Path(com_config.MODEL_FILE)
         if not path.is_file():
             raise SystemExit(f"The model file does not exist: {path}\n"
-                             f"The course model must be in the folder model, and the line MODEL_FILE of the file "
-                             f"src/ps_com/config.py must name it.")
+                             f"Copy the course model (.spp, any name) into the folder {com_config.MODEL_DIR}. "
+                             f"The file src/ps_com/config.py finds the single .spp there.")
         try:
             _FINGERPRINT.append(hashlib.sha256(path.read_bytes()).hexdigest()[:16])
         except OSError:

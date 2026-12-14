@@ -15,7 +15,22 @@ from pathlib import Path
 # Paths are independent of the terminal's working directory.
 # ============================================================
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-MODEL_FILE = PROJECT_ROOT / "model" / "Team9_Optimized.spp"
+MODEL_DIR = PROJECT_ROOT / "model"
+
+
+def find_model_file(folder=MODEL_DIR):
+    """Returns the single .spp file in the folder, whatever its name.
+    With no .spp, returns a path that does not exist, so the existing checks print what to do.
+    With more than one .spp, stops: keep one model in the folder or set MODEL_FILE by hand."""
+    folder = Path(folder)
+    models = sorted(p for p in folder.glob("*.spp") if p.is_file()) if folder.is_dir() else []
+    if len(models) > 1:
+        names = ", ".join(p.name for p in models)
+        raise RuntimeError(f"More than one .spp in {folder}: {names}. Keep one model in the folder.")
+    return models[0] if models else folder / "<put your .spp here>.spp"
+
+
+MODEL_FILE = find_model_file()
 MODEL_FRAME = ".Models.Model_Step_opt"
 
 LICENSE = "Student"
