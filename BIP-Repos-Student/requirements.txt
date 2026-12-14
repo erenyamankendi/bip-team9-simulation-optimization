@@ -1,0 +1,9 @@
+gymnasium
+matplotlib
+numpy
+pandas
+stable-baselines3[extra]
+tensorboard
+gurobipy        
+openpyxl        
+pywin32

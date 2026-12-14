@@ -1,0 +1,2 @@
+pywin32>=311
+gurobipy>=14,<15

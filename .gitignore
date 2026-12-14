@@ -1,0 +1,20 @@
+venv/
+.venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+*.spp
+*.zip
+*.zip.*
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+logs/
+tensorboard/
+runs/
+# Talimat disinda eklenenler (klasor incelemesinde bulundu)
+.venv-*/
+*.spp.bak
+*.pyc

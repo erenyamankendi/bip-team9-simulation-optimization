@@ -1,0 +1,135 @@
+=== Starting seed 1 | Model: ppo_plantsim_20261130_stan_seed1_run1 ===
+Active buffers: ['B1', 'B2', 'B5', 'B6'] + lot_size
+Reward mode: stan
+Starting Plant Simulation over COM (license 'Student') ...
+   model C:\Users\user\OneDrive\Masaüstü\BIPREAL\BIP-Repos-Student\model\team9_com_ym9ovqdm\Team9_COM.spp loaded in 5.9 s
+==================================================
+Starting RL training ...
+==================================================
+[Run 0001/ Seed: 1] B1=6, B2=11, B5=5, B6=24, lot_size=25 -> WIP: 95.18 | Output: 26.55 -> Reward: 0.4839
+[Run 0002/ Seed: 2] B1=25, B2=21, B5=10, B6=23, lot_size=30 -> WIP: 127.57 | Output: 28.27 -> Reward: 0.5169
+[Run 0003/ Seed: 3] B1=10, B2=5, B5=18, B6=23, lot_size=20 -> WIP: 94.57 | Output: 27.42 -> Reward: 0.4975
+[Run 0004/ Seed: 4] B1=12, B2=15, B5=24, B6=17, lot_size=25 -> WIP: 104.49 | Output: 28.11 -> Reward: 0.5230
+[Run 0005/ Seed: 5] B1=15, B2=20, B5=20, B6=15, lot_size=15 -> WIP: 93.68 | Output: 26.21 -> Reward: 0.4650
+[Run 0006/ Seed: 6] B1=12, B2=7, B5=22, B6=11, lot_size=20 -> WIP: 102.11 | Output: 27.19 -> Reward: 0.4760
+[Run 0007/ Seed: 7] B1=12, B2=20, B5=6, B6=7, lot_size=50 -> WIP: 151.65 | Output: 23.54 -> Reward: 0.4042
+[Run 0008/ Seed: 8] B1=23, B2=23, B5=7, B6=6, lot_size=45 -> WIP: 155.78 | Output: 24.81 -> Reward: 0.4268
+[Run 0009/ Seed: 9] B1=17, B2=5, B5=16, B6=24, lot_size=45 -> WIP: 143.32 | Output: 25.53 -> Reward: 0.4584
+[Run 0010/ Seed: 10] B1=9, B2=8, B5=19, B6=17, lot_size=25 -> WIP: 101.38 | Output: 27.85 -> Reward: 0.5105
+[Run 0011/ Seed: 1] B1=12, B2=9, B5=22, B6=24, lot_size=50 -> WIP: 150.93 | Output: 25.50 -> Reward: 0.4623
+[Run 0012/ Seed: 2] B1=20, B2=7, B5=23, B6=17, lot_size=25 -> WIP: 110.31 | Output: 28.18 -> Reward: 0.5157
+[Run 0013/ Seed: 3] B1=12, B2=20, B5=22, B6=18, lot_size=15 -> WIP: 90.58 | Output: 26.41 -> Reward: 0.4767
+[Run 0014/ Seed: 4] B1=23, B2=10, B5=23, B6=18, lot_size=10 -> WIP: 96.97 | Output: 22.74 -> Reward: 0.3609
+[Run 0015/ Seed: 5] B1=15, B2=21, B5=9, B6=10, lot_size=25 -> WIP: 111.22 | Output: 26.77 -> Reward: 0.4718
+[Run 0016/ Seed: 6] B1=17, B2=20, B5=22, B6=15, lot_size=35 -> WIP: 130.92 | Output: 28.75 -> Reward: 0.5334
+[Run 0017/ Seed: 7] B1=18, B2=9, B5=20, B6=22, lot_size=35 -> WIP: 127.83 | Output: 27.78 -> Reward: 0.5111
+[Run 0018/ Seed: 8] B1=13, B2=21, B5=23, B6=6, lot_size=35 -> WIP: 129.96 | Output: 27.20 -> Reward: 0.4911
+[Run 0019/ Seed: 9] B1=12, B2=8, B5=16, B6=18, lot_size=10 -> WIP: 79.52 | Output: 22.45 -> Reward: 0.3656
+[Run 0020/ Seed: 10] B1=15, B2=20, B5=23, B6=14, lot_size=50 -> WIP: 159.74 | Output: 26.53 -> Reward: 0.4806
+[Run 0021/ Seed: 1] B1=9, B2=17, B5=22, B6=13, lot_size=50 -> WIP: 150.50 | Output: 26.15 -> Reward: 0.4753
+[Run 0022/ Seed: 2] B1=24, B2=7, B5=16, B6=18, lot_size=25 -> WIP: 111.27 | Output: 27.88 -> Reward: 0.5059
+[Run 0023/ Seed: 3] B1=14, B2=6, B5=14, B6=5, lot_size=30 -> WIP: 111.82 | Output: 25.42 -> Reward: 0.4421
+[Run 0024/ Seed: 4] B1=25, B2=7, B5=9, B6=6, lot_size=20 -> WIP: 108.17 | Output: 24.34 -> Reward: 0.3930
+[Run 0025/ Seed: 5] B1=11, B2=15, B5=10, B6=12, lot_size=15 -> WIP: 77.69 | Output: 24.26 -> Reward: 0.4271
+[Run 0026/ Seed: 6] B1=6, B2=14, B5=19, B6=12, lot_size=45 -> WIP: 137.63 | Output: 26.18 -> Reward: 0.4742
+[Run 0027/ Seed: 7] B1=6, B2=19, B5=20, B6=21, lot_size=45 -> WIP: 140.42 | Output: 26.85 -> Reward: 0.4947
+[Run 0028/ Seed: 8] B1=11, B2=6, B5=5, B6=21, lot_size=20 -> WIP: 92.82 | Output: 25.31 -> Reward: 0.4385
+[Run 0029/ Seed: 9] B1=13, B2=23, B5=8, B6=20, lot_size=30 -> WIP: 117.45 | Output: 28.22 -> Reward: 0.5188
+[Run 0030/ Seed: 10] B1=15, B2=19, B5=13, B6=22, lot_size=20 -> WIP: 111.12 | Output: 27.91 -> Reward: 0.4941
+[Run 0031/ Seed: 1] B1=17, B2=19, B5=23, B6=17, lot_size=45 -> WIP: 148.65 | Output: 27.77 -> Reward: 0.5133
+[Run 0032/ Seed: 2] B1=7, B2=5, B5=9, B6=23, lot_size=40 -> WIP: 121.94 | Output: 24.45 -> Reward: 0.4358
+[AI INFO] Check at step 32: improvement=-0.0076 < min_delta=0.002 -> fail_streak=1/3
+[Run 0033/ Seed: 3] B1=18, B2=5, B5=10, B6=19, lot_size=10 -> WIP: 80.85 | Output: 22.30 -> Reward: 0.3568
+[Run 0034/ Seed: 4] B1=15, B2=24, B5=19, B6=25, lot_size=40 -> WIP: 137.60 | Output: 27.98 -> Reward: 0.5231
+[Run 0035/ Seed: 5] B1=18, B2=20, B5=9, B6=8, lot_size=40 -> WIP: 139.03 | Output: 26.04 -> Reward: 0.4603
+[Run 0036/ Seed: 6] B1=13, B2=16, B5=5, B6=23, lot_size=20 -> WIP: 104.94 | Output: 25.96 -> Reward: 0.4467
+[Run 0037/ Seed: 7] B1=14, B2=13, B5=14, B6=21, lot_size=50 -> WIP: 154.31 | Output: 25.37 -> Reward: 0.4536
+[Run 0038/ Seed: 8] B1=6, B2=14, B5=10, B6=8, lot_size=10 -> WIP: 72.63 | Output: 20.56 -> Reward: 0.3157
+[Run 0039/ Seed: 9] B1=15, B2=11, B5=25, B6=19, lot_size=15 -> WIP: 92.13 | Output: 26.39 -> Reward: 0.4720
+[Run 0040/ Seed: 10] B1=14, B2=7, B5=11, B6=16, lot_size=20 -> WIP: 98.32 | Output: 26.78 -> Reward: 0.4689
+[Run 0041/ Seed: 1] B1=13, B2=8, B5=15, B6=14, lot_size=20 -> WIP: 94.98 | Output: 27.39 -> Reward: 0.4909
+[Run 0042/ Seed: 2] B1=5, B2=13, B5=23, B6=5, lot_size=45 -> WIP: 135.83 | Output: 24.76 -> Reward: 0.4398
+[Run 0043/ Seed: 3] B1=7, B2=25, B5=17, B6=16, lot_size=25 -> WIP: 104.24 | Output: 27.66 -> Reward: 0.5105
+[Run 0044/ Seed: 4] B1=25, B2=10, B5=13, B6=18, lot_size=10 -> WIP: 91.68 | Output: 22.18 -> Reward: 0.3484
+[Run 0045/ Seed: 5] B1=13, B2=7, B5=24, B6=10, lot_size=50 -> WIP: 149.80 | Output: 24.65 -> Reward: 0.4371
+[Run 0046/ Seed: 6] B1=19, B2=7, B5=11, B6=19, lot_size=30 -> WIP: 116.40 | Output: 27.54 -> Reward: 0.4986
+[Run 0047/ Seed: 7] B1=19, B2=25, B5=5, B6=22, lot_size=35 -> WIP: 134.19 | Output: 27.55 -> Reward: 0.4994
+[Run 0048/ Seed: 8] B1=25, B2=11, B5=10, B6=22, lot_size=40 -> WIP: 143.63 | Output: 26.14 -> Reward: 0.4650
+[Run 0049/ Seed: 9] B1=22, B2=9, B5=12, B6=25, lot_size=40 -> WIP: 141.37 | Output: 26.79 -> Reward: 0.4830
+[Run 0050/ Seed: 10] B1=15, B2=22, B5=24, B6=6, lot_size=15 -> WIP: 98.44 | Output: 24.07 -> Reward: 0.4032
+[Run 0051/ Seed: 1] B1=19, B2=12, B5=7, B6=20, lot_size=40 -> WIP: 135.71 | Output: 26.07 -> Reward: 0.4666
+[Run 0052/ Seed: 2] B1=21, B2=6, B5=14, B6=5, lot_size=40 -> WIP: 134.84 | Output: 24.27 -> Reward: 0.4174
+[Run 0053/ Seed: 3] B1=11, B2=7, B5=8, B6=12, lot_size=30 -> WIP: 108.63 | Output: 25.81 -> Reward: 0.4552
+[Run 0054/ Seed: 4] B1=22, B2=9, B5=21, B6=12, lot_size=10 -> WIP: 92.50 | Output: 22.43 -> Reward: 0.3506
+[Run 0055/ Seed: 5] B1=24, B2=5, B5=18, B6=6, lot_size=50 -> WIP: 157.50 | Output: 23.68 -> Reward: 0.4057
+[Run 0056/ Seed: 6] B1=22, B2=11, B5=6, B6=7, lot_size=25 -> WIP: 113.82 | Output: 25.30 -> Reward: 0.4253
+[Run 0057/ Seed: 7] B1=7, B2=24, B5=23, B6=17, lot_size=25 -> WIP: 104.87 | Output: 28.16 -> Reward: 0.5257
+[Run 0058/ Seed: 8] B1=14, B2=12, B5=16, B6=17, lot_size=45 -> WIP: 143.54 | Output: 25.45 -> Reward: 0.4548
+[Run 0059/ Seed: 9] B1=22, B2=7, B5=10, B6=16, lot_size=45 -> WIP: 146.78 | Output: 24.94 -> Reward: 0.4372
+[Run 0060/ Seed: 10] B1=10, B2=7, B5=14, B6=23, lot_size=45 -> WIP: 137.13 | Output: 25.55 -> Reward: 0.4612
+[Run 0061/ Seed: 1] B1=13, B2=10, B5=23, B6=5, lot_size=20 -> WIP: 110.04 | Output: 25.70 -> Reward: 0.4263
+[Run 0062/ Seed: 2] B1=17, B2=9, B5=23, B6=9, lot_size=15 -> WIP: 87.80 | Output: 25.20 -> Reward: 0.4401
+[Run 0063/ Seed: 3] B1=22, B2=8, B5=17, B6=17, lot_size=25 -> WIP: 112.87 | Output: 27.84 -> Reward: 0.5020
+[Run 0064/ Seed: 4] B1=12, B2=9, B5=21, B6=24, lot_size=40 -> WIP: 130.67 | Output: 27.00 -> Reward: 0.4985
+[AI INFO] Check at step 64: improvement=-0.0021 < min_delta=0.002 -> fail_streak=2/3
+[Run 0065/ Seed: 5] B1=8, B2=15, B5=17, B6=7, lot_size=20 -> WIP: 97.56 | Output: 25.77 -> Reward: 0.4451
+[Run 0066/ Seed: 6] B1=11, B2=9, B5=20, B6=25, lot_size=25 -> WIP: 103.70 | Output: 28.32 -> Reward: 0.5270
+[Run 0067/ Seed: 7] B1=17, B2=14, B5=6, B6=16, lot_size=50 -> WIP: 155.09 | Output: 24.26 -> Reward: 0.4219
+[Run 0068/ Seed: 8] B1=18, B2=6, B5=13, B6=12, lot_size=45 -> WIP: 142.53 | Output: 24.67 -> Reward: 0.4320
+[Run 0069/ Seed: 9] B1=22, B2=23, B5=11, B6=10, lot_size=20 -> WIP: 118.09 | Output: 26.74 -> Reward: 0.4528
+[Run 0070/ Seed: 10] B1=12, B2=9, B5=24, B6=18, lot_size=30 -> WIP: 114.90 | Output: 28.36 -> Reward: 0.5247
+[Run 0071/ Seed: 1] B1=15, B2=6, B5=12, B6=12, lot_size=20 -> WIP: 95.15 | Output: 26.90 -> Reward: 0.4742
+[Run 0072/ Seed: 2] B1=20, B2=22, B5=8, B6=11, lot_size=20 -> WIP: 113.66 | Output: 26.28 -> Reward: 0.4441
+[Run 0073/ Seed: 3] B1=18, B2=10, B5=16, B6=7, lot_size=25 -> WIP: 110.25 | Output: 26.64 -> Reward: 0.4669
+[Run 0074/ Seed: 4] B1=25, B2=18, B5=15, B6=24, lot_size=15 -> WIP: 100.69 | Output: 26.56 -> Reward: 0.4723
+[Run 0075/ Seed: 5] B1=10, B2=22, B5=17, B6=16, lot_size=15 -> WIP: 86.68 | Output: 26.08 -> Reward: 0.4694
+[Run 0076/ Seed: 6] B1=17, B2=5, B5=23, B6=17, lot_size=50 -> WIP: 153.87 | Output: 25.18 -> Reward: 0.4496
+[Run 0077/ Seed: 7] B1=9, B2=16, B5=23, B6=16, lot_size=25 -> WIP: 105.72 | Output: 28.12 -> Reward: 0.5187
+[Run 0078/ Seed: 8] B1=7, B2=17, B5=20, B6=10, lot_size=35 -> WIP: 119.16 | Output: 27.05 -> Reward: 0.4951
+[Run 0079/ Seed: 9] B1=5, B2=16, B5=18, B6=13, lot_size=35 -> WIP: 116.58 | Output: 27.27 -> Reward: 0.5024
+[Run 0080/ Seed: 10] B1=9, B2=25, B5=14, B6=24, lot_size=30 -> WIP: 114.31 | Output: 28.49 -> Reward: 0.5341
+[Run 0081/ Seed: 1] B1=10, B2=11, B5=22, B6=14, lot_size=50 -> WIP: 149.18 | Output: 25.81 -> Reward: 0.4666
+[Run 0082/ Seed: 2] B1=18, B2=25, B5=18, B6=12, lot_size=25 -> WIP: 115.13 | Output: 27.97 -> Reward: 0.5085
+[Run 0083/ Seed: 3] B1=12, B2=8, B5=10, B6=7, lot_size=20 -> WIP: 97.00 | Output: 24.85 -> Reward: 0.4141
+[Run 0084/ Seed: 4] B1=7, B2=11, B5=21, B6=20, lot_size=30 -> WIP: 104.60 | Output: 27.34 -> Reward: 0.5115
+[Run 0085/ Seed: 5] B1=22, B2=10, B5=5, B6=10, lot_size=20 -> WIP: 106.21 | Output: 24.44 -> Reward: 0.3987
+[Run 0086/ Seed: 6] B1=24, B2=21, B5=17, B6=8, lot_size=35 -> WIP: 137.02 | Output: 27.92 -> Reward: 0.5043
+[Run 0087/ Seed: 7] B1=5, B2=11, B5=7, B6=18, lot_size=30 -> WIP: 104.64 | Output: 26.35 -> Reward: 0.4759
+[Run 0088/ Seed: 8] B1=20, B2=18, B5=20, B6=10, lot_size=40 -> WIP: 142.92 | Output: 27.08 -> Reward: 0.4881
+[Run 0089/ Seed: 9] B1=18, B2=24, B5=19, B6=10, lot_size=40 -> WIP: 143.21 | Output: 27.99 -> Reward: 0.5111
+[Run 0090/ Seed: 10] B1=11, B2=25, B5=12, B6=14, lot_size=45 -> WIP: 147.22 | Output: 26.82 -> Reward: 0.4852
+[Run 0091/ Seed: 1] B1=14, B2=16, B5=17, B6=17, lot_size=25 -> WIP: 106.46 | Output: 28.40 -> Reward: 0.5243
+[Run 0092/ Seed: 2] B1=20, B2=19, B5=19, B6=20, lot_size=20 -> WIP: 114.64 | Output: 28.13 -> Reward: 0.5015
+[Run 0093/ Seed: 3] B1=12, B2=21, B5=5, B6=24, lot_size=25 -> WIP: 109.97 | Output: 26.97 -> Reward: 0.4838
+[Run 0094/ Seed: 4] B1=20, B2=23, B5=7, B6=22, lot_size=20 -> WIP: 114.26 | Output: 27.03 -> Reward: 0.4710
+[Run 0095/ Seed: 5] B1=10, B2=6, B5=17, B6=13, lot_size=20 -> WIP: 91.78 | Output: 26.55 -> Reward: 0.4727
+[Run 0096/ Seed: 6] B1=5, B2=7, B5=14, B6=9, lot_size=50 -> WIP: 139.51 | Output: 23.61 -> Reward: 0.4132
+[AI INFO] Check at step 96: improvement=-0.0000 < min_delta=0.002 -> fail_streak=3/3
+
+[AI INFO] Optimum reached! No sufficient improvement over 3 consecutive checks (windows of 16 runs each). Stopping training.
+
+============================================================
+    BEST RESULT OF THIS SEED
+============================================================
+ -> B1             : 9
+ -> B2             : 25
+ -> B5             : 14
+ -> B6             : 24
+ -> lot_size       : 30
+ -> WIP reached      : 114.31
+ -> Parts per hour   : 28.49
+ -> Maximum reward   : 0.5341
+ -> Found at run     : 80
+============================================================
+
+  60% --------------------               96/160  [ 0:05:18 < 0:04:48 , 0 it/s ]
+Model and normalization statistics saved for seed 1.
+Preparing CSV file for Excel...
+CSV for seed 1 successfully processed.
+Writing Excel sheet...
+Excel updated: 1 seed(s) + summary.
+Excel file updated: C:\Users\user\OneDrive\Masaüstü\BIPREAL\BIP-Repos-Student\results\rl_agent\team9\stan_seed1\attempt-cxfd6kjo\Results_20261130_stan\PPO_Results_stan.xlsx
+=== Seed 1 fully completed ===
+Note: 5 action dimensions active - skipping the 2D buffer scatter map (Plot 3), since a flat 2D plot can't represent more than 2 dimensions. Consider a parallel-coordinates plot or pairwise 2D slices instead.
+C:\Users\user\OneDrive\Masaüstü\BIPREAL\BIP-Repos-Student\src\rl_agent\plotting.py:80: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()

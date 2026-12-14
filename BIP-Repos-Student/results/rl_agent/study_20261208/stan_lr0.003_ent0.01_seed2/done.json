@@ -1,0 +1,16 @@
+{
+  "CURRENT_SEED": 2,
+  "SIMULATION_SEED": 2,
+  "N_STEPS": 128,
+  "BATCH_SIZE": 32,
+  "N_EPOCHS": 10,
+  "LEARNING_RATE": 0.003,
+  "ENT_COEF": 0.01,
+  "TOTAL_TIMESTEPS": 1024,
+  "EARLY_STOPPING_ENABLED": false,
+  "ENABLE_PLOTS": false,
+  "REWARD_MODE": "stan",
+  "reward_typ": "stan",
+  "FAKTOR_WIP": 0.3,
+  "FAKTOR_AUSBRINGUNG": 0.7
+}

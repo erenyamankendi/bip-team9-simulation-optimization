@@ -1,0 +1,24 @@
+{
+  "case": "stan",
+  "ppo_seed": 1,
+  "attempt": "attempt-cxfd6kjo",
+  "episodes": 96,
+  "best_episode": 80,
+  "setting": [
+    30,
+    9,
+    25,
+    14,
+    24
+  ],
+  "seed": 10,
+  "wip": 114.30559420077616,
+  "pph": 28.48598346032673,
+  "reward": 0.5341,
+  "stopping": "callback",
+  "tb": "attempt-cxfd6kjo\\tensorboard\\stan_seed_1_1",
+  "model": {
+    "sha256": "8f73ac5cf14bd089f1c876321469eb4a3c96c75d86ccc505237b017985a69280",
+    "frame": ".Models.Model_Step_opt"
+  }
+}

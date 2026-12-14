@@ -1,0 +1,12 @@
+{
+  "wip_mean_normalized": 0.5025937357864929,
+  "wip_mean": 144.74699590650997,
+  "parts_per_hour_normalized": 0.8032991746322573,
+  "parts_per_hour": 23.66081205280467,
+  "lot_size": 50,
+  "B1": 10,
+  "B2": 10,
+  "B5": 10,
+  "B6": 10,
+  "seed": 15
+}
