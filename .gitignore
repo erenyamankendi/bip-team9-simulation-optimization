@@ -18,3 +18,5 @@ runs/
 .venv-*/
 *.spp.bak
 *.pyc
+# team9.py ciktilari (yerel kosular)
+sonuclar/
