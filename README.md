@@ -2,6 +2,10 @@
 
 Bu proje VS Code'dan Team 9'un Windows 64-bit Plant Simulation 2504 modelini çalıştırır. Ana dosya `team9.py`. Bütün komutlarda parametre sırası **lot, B1, B2, B5, B6**. Sonuç dosyalarındaki PPH bitmiş parça/saat, WIP modelin olay anlarında örneklediği hat içi parça sayısının ortalamasıdır.
 
+## Uygulama
+
+`start_app.bat` dosyasına çift tıkla veya VS Code'da F5'e bas. Tarayıcıda hattı değiştirebileceğin, ayar ölçebileceğin ve dört yöntemle arama yapabileceğin uygulama açılır. Lisans yoksa kayıtlı koşularla çalışır ve bunu ekranda yazar. Ayrıntı: [optimizer_app/README.md](optimizer_app/README.md).
+
 ## İlk çalıştırma
 
 1. Arşivi bir klasöre çıkar. [Team9_Task3_Optimized.spp](https://chatgpt.com/library?file_id=libfile_86798d0cab3c8191be50eb2be926f684&account_id=personal) dosyasını indirip `team9.py` ile aynı klasöre koy. Model zaten bilgisayarındaysa aynı dosyayı kullanabilirsin.
