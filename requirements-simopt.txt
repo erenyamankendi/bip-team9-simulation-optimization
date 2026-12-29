@@ -1,0 +1,9 @@
+# python -m simopt (method comparison). Linux and macOS can run "demo" and "replay".
+numpy>=2
+scipy>=1.14
+scikit-learn>=1.5
+matplotlib>=3.9
+gymnasium>=1.0
+stable-baselines3>=2.6,<3
+pywin32>=311; sys_platform == "win32"
+pytest>=8
