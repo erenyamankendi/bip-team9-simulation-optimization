@@ -1,0 +1,2482 @@
+{
+ "13296f95514d474068c0ae9abaf3998afa20d6e492b959b6261ed3b38d90acf6": {
+  "method": "mip",
+  "repeat": 3,
+  "runs_used": 310,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "16bb06a4708ecdcffc61dd1d178920bcd468c2f192b904572c8bc3f91a42364d": {
+  "method": "bayes",
+  "repeat": 8,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     5,
+     17,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     25,
+     18,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     25,
+     18,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     25,
+     18,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     25,
+     20,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "2343980a9948e15bd06567dbd1d488dc88f8168af43a6e2c008dc55baf174968": {
+  "method": "ppo",
+  "repeat": 9,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     30,
+     18,
+     14,
+     20,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     18,
+     19,
+     20,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     17,
+     24,
+     20,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     17,
+     25,
+     23,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "2b1744ae3259337346a16be029adbf6f0f33a5d2421cd19f80ccb99a54e91cc6": {
+  "method": "ppo",
+  "repeat": 7,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     6,
+     17,
+     19,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     12,
+     17,
+     23,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     16,
+     25,
+     23,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     16,
+     17,
+     23,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "2da7c0c66279d10541bedf00cf41a081484b1b72c652767590a9fe1990b3bc68": {
+  "method": "mip",
+  "repeat": 0,
+  "runs_used": 300,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "33dd9c67f1cd93cd1d57b27e2765a2007a967058194169094166d7e3f6c7bba3": {
+  "method": "random",
+  "repeat": 3,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     20,
+     22,
+     22,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     20,
+     22,
+     22,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     20,
+     22,
+     22,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     20,
+     22,
+     22,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     18,
+     22,
+     23,
+     16
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "35d69d51837184f79eec30aa5dc76317947bd10b7f20c587f85189c728c0eb49": {
+  "method": "mip",
+  "repeat": 1,
+  "runs_used": 330,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     5,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     15,
+     22,
+     22,
+     22
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     9,
+     24,
+     24,
+     22
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     9,
+     24,
+     24,
+     22
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "3eeb89d8526f0d3ecf390f70315cb352697b4eefcddafaf11625cd2bd6aa3989": {
+  "method": "random",
+  "repeat": 8,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     20,
+     10,
+     15,
+     18,
+     19
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     30,
+     17,
+     24,
+     17,
+     21
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     30,
+     17,
+     24,
+     17,
+     21
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     16,
+     16,
+     21,
+     22
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     24,
+     25,
+     21,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "477fc2b203e422ae66b1af41e2768718701fee7435f89406d1054c38ddb37c0e": {
+  "method": "bayes",
+  "repeat": 6,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     25,
+     21,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "490f1e6abc057f0bc915351b24a049ef9eaa5d6278059934b3bc1159860c27c8": {
+  "method": "mip",
+  "repeat": 7,
+  "runs_used": 340,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     15,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     14,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     14,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     14,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "4bb629aa105418b0f7d13e06ba0691b4c14c80b704889ec4b2e320c1f2710411": {
+  "method": "mip",
+  "repeat": 4,
+  "runs_used": 320,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "5995d31814d28a72cf59607c7330e2735d13015a5b39b3a35fc5129f10ba2677": {
+  "method": "random",
+  "repeat": 1,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     17,
+     21,
+     16,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     20,
+     15,
+     8,
+     24,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     20,
+     15,
+     8,
+     24,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     14,
+     19,
+     22,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     20,
+     10,
+     19,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "5def86b13b0ba9325c311f64a31a8010df3a70b13f76e58791e78365c994bf30": {
+  "method": "bayes",
+  "repeat": 7,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     12,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     11,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     12,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     12,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     23,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "630ac2d3a94c80d6b80fe574f633c597af42ea38be2af5c94dbe2fd2ec2eea05": {
+  "method": "ppo",
+  "repeat": 5,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     30,
+     13,
+     18,
+     16,
+     19
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     12,
+     20,
+     22,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     11,
+     24,
+     21,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     12,
+     24,
+     22,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "6489350222cb8149143da53900e4a101fde2d4e54a533721c02e8553a3ed42cb": {
+  "method": "random",
+  "repeat": 7,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     20,
+     14,
+     18,
+     9,
+     22
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     14,
+     21,
+     12,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     19,
+     20,
+     17
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     17,
+     17,
+     25,
+     19
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     18,
+     23,
+     23,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "6d96874c3ab7c8673ac61cc398952eb1e3b823773b8a373b2e8d66e9d6e6aef7": {
+  "method": "ppo",
+  "repeat": 2,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     20,
+     7,
+     25,
+     19,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     23,
+     25,
+     17,
+     21
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     7,
+     25,
+     20,
+     21
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     13,
+     25,
+     25,
+     20
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "738da3574769fcf69f9586e32dddb6061a9416887ae08daca2e675dde9ef288f": {
+  "method": "mip",
+  "repeat": 5,
+  "runs_used": 320,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "795f582e01ea979f4dad9547c95aff57bd2c2c9c036557914e6ede4686f2ace3": {
+  "method": "random",
+  "repeat": 4,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     30,
+     21,
+     22,
+     25,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     30,
+     21,
+     22,
+     25,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     13,
+     11,
+     25,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     13,
+     11,
+     25,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     13,
+     11,
+     25,
+     20
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "888d00b965b24bba5c5c6ae4b7830a99acac248846125f58ff625d223d87a1c2": {
+  "method": "mip",
+  "repeat": 9,
+  "runs_used": 340,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     15,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     14,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     14,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     14,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "8c644c5b8f325c892bac1558341e0ec745873f3f3d5359018548bfa144aed2ea": {
+  "method": "random",
+  "repeat": 6,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     9,
+     24,
+     11,
+     21
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     20,
+     11,
+     19,
+     20,
+     19
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     11,
+     25,
+     22,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     11,
+     25,
+     22,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     11,
+     25,
+     22,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "9026dbe88821e249d49c2899ad8ac2cfee235c5128fda56204066235d4421f59": {
+  "method": "mip",
+  "repeat": 8,
+  "runs_used": 310,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "9574e8c2a63b11c107f5d6582b496a1063ceed3bb4868f9c5143b24c7b9e80cc": {
+  "method": "random",
+  "repeat": 2,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     8,
+     6,
+     23,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     11,
+     18,
+     18,
+     21
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     20,
+     13,
+     16,
+     19,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     24,
+     15,
+     23,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     24,
+     15,
+     23,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "99a185b0e5c8142c601d7a6bbee9117649186ca3b9c3a7d645a7206b0153bedc": {
+  "method": "bayes",
+  "repeat": 3,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     18,
+     15,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     19,
+     16,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     19,
+     16,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     19,
+     16,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     19,
+     17,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "9aedb33a53222695e41b725b8669d3a57ccf71e896f3afa40a037d8a96a4b028": {
+  "method": "bayes",
+  "repeat": 9,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     18,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     18,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     18,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     18,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     18,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "a14ccd25626a48b1afeb9d29ec21a600ef3e095570aa3dafbfcbfcd8c1ed0b34": {
+  "method": "random",
+  "repeat": 0,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     6,
+     5,
+     22,
+     18
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     30,
+     16,
+     23,
+     25,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     30,
+     16,
+     23,
+     25,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     19,
+     25,
+     16,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     19,
+     25,
+     16,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "a27febec9be193a96620f6009f65b797fd6ba7029b6aef87dde592185320fbfa": {
+  "method": "mip",
+  "repeat": 6,
+  "runs_used": 310,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     15,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     16,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     16,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     16,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "a994bff37ca2f1187761ddf0525e331adb33622a29e877fb3d096e82ae2e8e58": {
+  "method": "ppo",
+  "repeat": 8,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     30,
+     11,
+     21,
+     17,
+     22
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     14,
+     16,
+     22,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     14,
+     18,
+     22,
+     23
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     12,
+     24,
+     22,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "adeab8d9628ec5f078b69b01d606cf4e30f044f8687216599383ba67220d5c57": {
+  "method": "ppo",
+  "repeat": 0,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     8,
+     22,
+     18,
+     14
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     11,
+     19,
+     20,
+     14
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     11,
+     16,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     9,
+     19,
+     25,
+     21
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "adfbb8ba246d4df0118e34e92b933901a32345c876ba4628cf04aaa99d45f318": {
+  "method": "bayes",
+  "repeat": 4,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "b2f55925c49ab0b362dba5f3938b1678654a5ee15aff91456369d1c1a6975b35": {
+  "method": "bayes",
+  "repeat": 2,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     18,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     18,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     18,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     16,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "b4c1531c4c9f3d3e8af1a3d8aef234534a87d17025d4d9ea66d3491727dfe928": {
+  "method": "bayes",
+  "repeat": 5,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     9,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     9,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     13,
+     25,
+     25,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     13,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     15,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "c8755c995ab3b5c4169829f0e91d4088a5beafa61a44fe6bc27d5bc020b83476": {
+  "method": "random",
+  "repeat": 9,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     23,
+     7,
+     18,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     20,
+     13,
+     24,
+     24,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     20,
+     13,
+     24,
+     24,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     20,
+     13,
+     24,
+     24,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     18,
+     21,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "d5970b234d94eb7931926aa7a19ac814ad765fea31f7ffa02002d39e23ecfd3f": {
+  "method": "mip",
+  "repeat": 2,
+  "runs_used": 310,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     50,
+     10,
+     25,
+     10,
+     10
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     10,
+     24,
+     24,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "db57264b879f43c240261d828afbe879636c143c1997254334775f05ac96fc5c": {
+  "method": "bayes",
+  "repeat": 1,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     25,
+     14,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     14,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     14,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     14,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     15,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "dbc01ff21dea86776923ba75b0c7e485c5c9c4fca5c1202e9462d7c9ed8b3977": {
+  "method": "bayes",
+  "repeat": 0,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     25,
+     12,
+     19,
+     25,
+     22
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     19,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     25,
+     19,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     25,
+     20,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     25,
+     21,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "e7043f28b50776dfd556b9f790dd8bc8db305ac2264285d4962c15b7d58aaaf9": {
+  "method": "ppo",
+  "repeat": 3,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     10,
+     25,
+     25,
+     19
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     30,
+     14,
+     25,
+     25,
+     19
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     11,
+     25,
+     23,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     13,
+     25,
+     23,
+     24
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "e9657c1d0670335df9e52158026a9bae3e1a30afa5866e167817e753a1ef4150": {
+  "method": "random",
+  "repeat": 5,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     20,
+     7,
+     9,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 128,
+    "setting": [
+     20,
+     7,
+     9,
+     24,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     20,
+     14,
+     9,
+     23,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     18,
+     12,
+     21,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     11,
+     17,
+     25,
+     23
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "ea0dfe72783bec5a23e66dd59f8b142e2abab6771fa2693059a385f419675f6d": {
+  "method": "ppo",
+  "repeat": 6,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     23,
+     21,
+     23,
+     18
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     30,
+     24,
+     18,
+     24,
+     20
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     15,
+     20,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     15,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "ec5aba4e8b797995ca2fa3a51685ee021756d263f1c3a7a20129d9ef8e6ee459": {
+  "method": "ppo",
+  "repeat": 4,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     25,
+     25,
+     23,
+     16,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     20,
+     25,
+     25,
+     24
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     9,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     13,
+     15,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ },
+ "f3068131944fd22423e3612fc1ca92cbac1a528b12bb7cc896beacd64162092f": {
+  "method": "ppo",
+  "repeat": 1,
+  "runs_used": 1024,
+  "recommendations": [
+   {
+    "runs": 64,
+    "setting": [
+     50,
+     10,
+     10,
+     10,
+     10
+    ],
+    "is_fallback": true
+   },
+   {
+    "runs": 128,
+    "setting": [
+     20,
+     18,
+     22,
+     24,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 256,
+    "setting": [
+     25,
+     8,
+     23,
+     24,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 512,
+    "setting": [
+     25,
+     18,
+     21,
+     24,
+     25
+    ],
+    "is_fallback": false
+   },
+   {
+    "runs": 1024,
+    "setting": [
+     25,
+     18,
+     25,
+     25,
+     25
+    ],
+    "is_fallback": false
+   }
+  ]
+ }
+}
