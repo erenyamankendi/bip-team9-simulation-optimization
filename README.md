@@ -26,6 +26,7 @@ python -m venv .venv
 | `team9.py deneme --setting 20 10 5 20 25 --reps 10` | Seçtiğin ayarı 1–10 tohumlarıyla ölçer. |
 | `team9.py deneme --setting 20 10 5 20 20 --first-seed 11 --reps 10` | Deney 12'yi daha önce kullanılmayan 11–20 tohumları ile yeniden ölçer. Bulduğun adayı aynı tohumlarla çalıştırarak kıyaslayabilirsin. |
 | `team9.py finalistler` | Sunumdaki altı finalisti aynı on tohumla tekrar çalıştırır. En iyi gözlenen ortalama PPH'nin %98'ine ulaşanlar arasından en düşük ortalama WIP'i seçer. |
+| `team9.py finalistler --first-seed 21` | Altı finalisti ve Exp13 başlangıç ayarını hiç kullanılmamış 21–30 tohumlarıyla ölçer. Tohum 1–10 eğitim ve seçimde, 11–20 PPO ve MIP karşılaştırmasında kullanıldı. Bağımsız doğrulama için 21–30 kullan. |
 | `team9.py mip` | Dersin Gurobi yöntemiyle yeni ayarlar arar. |
 | `team9.py mip --solver table` | Aynı doğrusal toplamsal tahmin modelini her karar grubunda en iyi tablo girişini seçerek çözer. Bu seçenek Gurobi kullanmaz. Eşit puanlı önerilerde sonuç sırası farklı olabilir. Bu mod için yalnızca `pywin32` kurmak yeterlidir. |
 | `team9.py ppo --budget 64` | PPO ile ayar önerir. Önce aşağıdaki isteğe bağlı kurulumu yap. |

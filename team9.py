@@ -43,14 +43,17 @@ def parse_args():
     parser.add_argument("--setting", nargs=5, type=int, metavar=PARAMS,
                         help="deneme: lot B1 B2 B5 B6 (default: Exp12)")
     parser.add_argument("--reps", type=int, default=None, help="deneme: replications (default: 1)")
-    parser.add_argument("--first-seed", type=int, default=None, help="deneme: first seed (default: 1)")
+    parser.add_argument("--first-seed", type=int, default=None,
+                        help="deneme/finalistler: first seed (default: 1). Use 21 for seeds never used before.")
     parser.add_argument("--solver", choices=["gurobi", "table"], default=None, help="mip: surrogate solver")
     parser.add_argument("--max-rounds", type=int, default=None, help="mip: limit rounds after the 25 anchors")
     parser.add_argument("--budget", type=int, default=None, help="ppo: number of actions (default: 64)")
     parser.add_argument("--output", type=Path, default=HERE / "sonuclar")
     args = parser.parse_args()
-    if args.mode != "deneme" and any(x is not None for x in (args.setting, args.reps, args.first_seed)):
-        parser.error("--setting, --reps and --first-seed apply to deneme only.")
+    if args.mode != "deneme" and any(x is not None for x in (args.setting, args.reps)):
+        parser.error("--setting and --reps apply to deneme only.")
+    if args.mode not in ("deneme", "finalistler") and args.first_seed is not None:
+        parser.error("--first-seed applies to deneme and finalistler only.")
     if args.mode != "mip" and (args.solver is not None or args.max_rounds is not None):
         parser.error("--solver and --max-rounds apply to mip only.")
     if args.mode != "ppo" and args.budget is not None:
@@ -143,7 +146,10 @@ def run_live(args, folder):
             setting = tuple(args.setting) if args.setting else EXP12
             report([measure(setting, *evaluate(setting))], folder, replications=n)
         elif args.mode == "finalistler":
-            report([measure(s, *evaluate(s)) for _, s, _, _ in FINALISTS], folder, rule98=True)
+            first = args.first_seed or 1
+            print(f"Finalists and the Exp13 baseline, seeds {first}-{first + n - 1}.")
+            settings = [s for _, s, _, _ in FINALISTS] + [BASE]
+            report([measure(s, *evaluate(s)) for s in settings], folder, rule98=True)
         elif args.mode == "mip":
             solver = args.solver or "gurobi"
             print(f"MIP table solver: {solver}. Initial design: 25 settings x 10 seeds.")
