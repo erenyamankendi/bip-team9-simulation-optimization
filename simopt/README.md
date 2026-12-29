@@ -7,13 +7,27 @@ same number of simulation runs.
 python -m pip install -r requirements-simopt.txt
 python -m simopt demo --quick     # no licence: a statistical stand-in, not a measurement
 python -m simopt run --quick      # checks the setup in Plant Simulation, about 800 runs
-python -m simopt run              # full study, about 35,000 runs; run it again to resume
+python -m simopt run              # full study, about 27,000 runs; run it again to resume
 python -m simopt replay FOLDER    # rebuilds the report from exported runs, no licence
 python -m pytest tests/simopt
 ```
 
 The model (.spp) belongs in `BIP-Repos-Student/model/`. Results go to `sonuclar/simopt/<mode>/`: `summary.md`,
-two figures, CSV tables, and `runs.csv` with `trials.json` for `replay`.
+two figures, CSV tables, and `runs.csv` with `trials.json` for `replay`. That folder is scratch space. A study
+worth keeping is moved to `results/simopt/<date>-<name>/` and committed.
+
+## Result of the full study (29 December 2026)
+
+27,035 Plant Simulation runs. [Full report](../results/simopt/2026-12-29-full-run/summary.md)
+
+- **Up to 128 runs, Bayesian optimization is best.** At 128 runs it beats random search by 0.0055 (p = 0.043).
+- **From 256 runs, the MIP loop has the highest mean.** It beats random search at 256 (p = 0.029) and 512 runs
+  (p = 0.043), and stops by itself after 300 to 340 runs.
+- **At 1,024 runs no method differs significantly from random search.** The MIP loop leads it by 0.0026
+  (p = 0.070). PPO and the MIP loop are 0.0003 apart.
+- The MIP and PPO settings of the course report hold on the new seeds: 0.5833 and 0.5842, baseline 0.4374.
+
+These results hold for this line, this score and these method configurations.
 
 ## Experiment design
 

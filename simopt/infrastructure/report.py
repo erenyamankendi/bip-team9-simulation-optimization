@@ -56,48 +56,51 @@ def _tables(folder, result, validated, candidates, front, origin) -> None:
             for s, k in sorted(candidates.items(), key=lambda item: item[1].wip)])
 
 
-def _axes(title: str, origin: str):
-    figure, axes = plt.subplots(figsize=(8, 5), dpi=200)
+def _style(axes, title: str) -> None:
     axes.set_title(title, loc="left", color=INK, fontsize=12)
-    figure.text(0.99, 0.01, f"Source: {origin}", ha="right", color=MUTED, fontsize=8)
     axes.grid(color=GRID, linewidth=0.8)
     axes.set_axisbelow(True)
     axes.spines[["top", "right"]].set_visible(False)
     axes.spines[["left", "bottom"]].set_color(GRID)
     axes.tick_params(colors=MUTED, length=0)
-    return figure, axes
-
-
-def _save(figure, axes, path: Path) -> None:
     axes.xaxis.label.set_color(MUTED)
     axes.yaxis.label.set_color(MUTED)
-    axes.legend(frameon=False, labelcolor=INK, fontsize=9, loc="lower right")
+
+
+def _save(figure, legend_axes, path: Path, origin: str) -> None:
+    legend_axes.legend(frameon=False, labelcolor=INK, fontsize=9, loc="lower right")
+    figure.text(0.99, 0.01, f"Source: {origin}", ha="right", color=MUTED, fontsize=8)
     figure.tight_layout(rect=(0, 0.03, 1, 1))
     figure.savefig(path)
     plt.close(figure)
 
 
 def _curve_figure(path: Path, result: StudyResult, plan: StudyPlan, origin: str) -> None:
-    figure, axes = _axes("Score of the recommended setting on unseen seeds", origin)
+    figure, (whole, detail) = plt.subplots(1, 2, figsize=(12, 5), dpi=200)
     methods = list(dict.fromkeys(p.method for p in result.curve))
-    for index, name in enumerate(methods):
-        points = [p for p in result.curve if p.method == name]
-        shift = 1.03 ** (index - (len(methods) - 1) / 2)  # keeps the intervals apart on the log axis
-        axes.errorbar([p.runs * shift for p in points], [p.mean for p in points],
-                      yerr=[[p.mean - p.low for p in points], [p.high - p.mean for p in points]],
-                      color=COLORS.get(name, MUTED), marker=MARKERS.get(name, "o"), markersize=7,
-                      markeredgecolor="white", linewidth=2, elinewidth=1.2, capsize=3,
-                      label=LABELS.get(name, name))
-    axes.set_xscale("log", base=2)
-    axes.set_xticks(plan.checkpoints, [str(c) for c in plan.checkpoints])
-    axes.minorticks_off()
-    axes.set_xlabel("Simulation runs spent (log scale)")
-    axes.set_ylabel(f"Test score, mean of {plan.repeats} repeats with 95 % interval")
-    _save(figure, axes, path)
+    for axes in (whole, detail):
+        for index, name in enumerate(methods):
+            points = [p for p in result.curve if p.method == name]
+            shift = 1.05 ** (index - (len(methods) - 1) / 2)  # keeps the intervals apart on the log axis
+            axes.errorbar([p.runs * shift for p in points], [p.mean for p in points],
+                          yerr=[[p.mean - p.low for p in points], [p.high - p.mean for p in points]],
+                          color=COLORS.get(name, MUTED), marker=MARKERS.get(name, "o"), markersize=7,
+                          markeredgecolor="white", linewidth=2, elinewidth=1.2, capsize=3,
+                          label=LABELS.get(name, name))
+        axes.set_xscale("log", base=2)
+        axes.set_xticks(plan.checkpoints, [str(c) for c in plan.checkpoints])
+        axes.minorticks_off()
+        axes.set_xlabel("Simulation runs spent (log scale)")
+    whole.set_ylabel(f"Test score, mean of {plan.repeats} repeats with 95 % interval")
+    best = max(p.mean for p in result.curve)
+    detail.set_ylim(best - 0.018, best + 0.004)
+    _style(whole, "Score of the recommended setting on unseen seeds")
+    _style(detail, "The same, zoomed in on the best scores")
+    _save(figure, whole, path, origin)
 
 
 def _pareto_figure(path: Path, candidates, front, validated, origin: str) -> None:
-    figure, axes = _axes("Output and WIP: no setting beats the front on both", origin)
+    figure, axes = plt.subplots(figsize=(8, 5), dpi=200)
     dominated = [k for s, k in candidates.items() if s not in front]
     axes.scatter([k.wip for k in dominated], [k.pph for k in dominated], s=28, color="#b8b8b8",
                  edgecolor="white", label="Tested candidate")
@@ -108,7 +111,8 @@ def _pareto_figure(path: Path, candidates, front, validated, origin: str) -> Non
                  color="#f47230", edgecolor="white", zorder=3, label="Settings from the report")
     axes.set_xlabel("Mean parts in the line (WIP), lower is better")
     axes.set_ylabel("Finished parts per hour, higher is better")
-    _save(figure, axes, path)
+    _style(axes, "Output and WIP: no tested setting beats the front on both")
+    _save(figure, axes, path, origin)
 
 
 def _summary(result, plan, validated, front, candidates, origin, fingerprint) -> str:

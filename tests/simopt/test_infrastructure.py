@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 
 from simopt.__main__ import main
@@ -65,3 +67,11 @@ def test_demo_and_replay_give_the_same_report(tmp_path, capsys):
     for name in ("summary.md", "comparison.csv", "pareto.csv", "runs.csv", "trials.json"):
         assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
     assert "SURROGATE, NOT MEASURED" in (tmp_path / "a" / "summary.md").read_text()
+
+
+def test_the_published_study_can_be_rebuilt_without_plant_simulation(tmp_path):
+    pytest.importorskip("stable_baselines3")
+    published = Path(__file__).resolve().parents[2] / "results" / "simopt" / "2026-12-29-full-run"
+    assert main(["replay", str(published), "--output", str(tmp_path)]) == 0
+    for name in ("summary.md", "comparison.csv", "validation.csv", "pareto.csv", "recommendations.csv"):
+        assert (tmp_path / name).read_text() == (published / name).read_text(), name
