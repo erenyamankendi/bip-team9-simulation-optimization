@@ -4,12 +4,36 @@ import importlib.util
 import os
 from contextlib import contextmanager
 
-from simopt.domain.line import Objective
+from simopt.domain.line import Kpi, Objective, Setting
 from simopt.infrastructure.plant_simulation import PlantSimulationError, PlantSimulator
 from simopt.infrastructure.recorded import RecordedSimulator
 
 from optimizer_app.application.library import RunLibrary
 from optimizer_app.infrastructure.prediction import EstimatedSimulator, RegressionPredictor
+
+
+class OnDemand:
+    """Starts Plant Simulation at the first run it has to make, so recorded runs never wait for it."""
+
+    is_measurement = True
+
+    def __init__(self, simulator: PlantSimulator):
+        self._simulator = simulator
+        self._opened = False
+        self.fingerprint = simulator.fingerprint
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *error):
+        if self._opened:
+            self._simulator.__exit__(*error)
+
+    def run(self, setting: Setting, seed: int) -> Kpi:
+        if not self._opened:
+            self._simulator.__enter__()
+            self._opened = True
+        return self._simulator.run(setting, seed)
 
 
 class LiveSource:
@@ -36,7 +60,7 @@ class LiveSource:
 
         pythoncom.CoInitialize()  # COM needs this on every thread except the main one
         try:
-            with PlantSimulator(self._objective) as simulator:
+            with OnDemand(PlantSimulator(self._objective)) as simulator:
                 yield simulator
         finally:
             pythoncom.CoUninitialize()

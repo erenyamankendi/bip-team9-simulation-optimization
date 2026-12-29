@@ -50,8 +50,13 @@ main{max-width:1376px;margin:0 auto;padding:32px 32px 56px;display:flex;flex-dir
 .note{border:1px solid var(--rule);border-radius:6px;padding:12px 16px;font-size:15px;color:var(--ink2);background:var(--bg)}
 .note.warn{border-color:var(--warn)}.note.bad{border-color:var(--bad)}
 /* line schematic */
-.line{overflow-x:auto}
+.line{overflow-x:auto;container-type:inline-size}
 .line>*{min-width:1080px}
+/* The line needs 1108px. It shrinks while its text stays readable; below that it scrolls. */
+@container(max-width:1107px){.line>*{zoom:.94}}
+@container(max-width:1041px){.line>*{zoom:.86}}
+@container(max-width:952px){.line>*{zoom:.78}}
+@container(max-width:864px){.line>*{zoom:1}}
 .flow{display:flex;align-items:center}
 .wire{flex:1;min-width:16px;height:2px;background:var(--rule)}
 .st{flex:none;border:1px solid var(--rule);border-radius:4px;padding:10px;background:var(--bg)}

@@ -6,6 +6,8 @@ import os
 import pytest
 from conftest import ROOT, FakeLive
 
+from optimizer_app.infrastructure.sources import OnDemand
+
 REPORTED = [25, 14, 24, 24, 24]
 
 
@@ -124,3 +126,33 @@ def test_without_plant_simulation_the_app_says_so(start):
     sources = {s["id"]: s["problem"] for s in app.request("/api/info")[1]["sources"]}
     assert sources == {"live": "not_windows", "recorded": None, "estimate": None}
     assert app.request("/api/measure", {"source": "live", "setting": REPORTED})[1]["error"]["code"] == "not_windows"
+
+
+def test_plant_simulation_starts_only_for_a_run_that_is_not_recorded():
+    events = []
+
+    class Model:
+        fingerprint = "m"
+
+        def __enter__(self):
+            events.append("open")
+            return self
+
+        def __exit__(self, *_):
+            events.append("close")
+
+        def run(self, setting, seed):
+            events.append(seed)
+
+    with OnDemand(Model()) as simulator:
+        assert simulator.fingerprint == "m"
+    assert events == []
+    with OnDemand(Model()) as simulator:
+        simulator.run(None, 1)
+        simulator.run(None, 2)
+    assert events == ["open", 1, 2, "close"]
+    events.clear()
+    with pytest.raises(KeyError), OnDemand(Model()) as simulator:
+        simulator.run(None, 1)
+        raise KeyError
+    assert events == ["open", 1, "close"]
